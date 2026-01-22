@@ -1,12 +1,15 @@
 import { useState } from 'react'
 import './styles/main.less'
+import { Home } from './components/home'
+import { Layout } from './components/layout/Layout'
+
 
 function App() {
 
   return (
-    <div className="app">
-      <h1>Rasta Market</h1>
-    </div>
+    <Layout>
+      <Home />
+    </Layout>
   )
 }
 
