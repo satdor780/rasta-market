@@ -1,0 +1,24 @@
+import { Button } from "../../../shared"
+import styles from './About.module.less'
+
+export const About = () => {
+    return (
+        <div className={`d-flex ${styles.about}`}>
+            <div className={`d-flex flex-column justify-content-center ${styles.about__content}`}>
+                <div className={styles.about__content_info}>
+                    <h3 className={`font-heading fs-40 text-white ${styles.about__heading}`}>О НАС</h3>
+                    <p className={styles.about__paragraph}>RM команда которая старается минизировать вред вашему здоровью предоставляя максимально чистый и натуральный продукт.</p>
+                    <p className={styles.about__paragraph}>Нам важно качество от выбора семян и сортов до реализации, поэтому мы в поисках надежного персонала с мозгами.</p>
+                    <p className={styles.about__paragraph}>Мы всегда рады видеть новых сотрудников, но принимаем не всех</p>
+                    <div className={`d-flex ${styles.about__buttons}`}>
+                        <Button>Устроиться в команду</Button>
+                        <Button variant="outline">Задать вопрос</Button>
+                    </div>
+                </div>
+            </div>
+            <div className={`d-flex align-items-center justify-content-center ${styles.about__image}`}>
+                <img src='/images/about-image.png' alt="About" className={styles.about__imageElement} />
+            </div>
+        </div>
+    )
+}
