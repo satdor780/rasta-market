@@ -1,4 +1,4 @@
-import { About, Calc, Intro } from "./components"
+import { About, Calc, Intro, Discount } from "./components"
 
 export const Home = () => {
     return (
@@ -6,6 +6,7 @@ export const Home = () => {
             <Intro />
             <Calc />
             <About />
+            <Discount />
         </div>
     )
 }
