@@ -4,6 +4,10 @@
     padding: 5.875rem 0 6.28rem;
     max-width: 64.875rem;
     margin: 0 auto;
+    @media (max-width: @screen-md){
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 .empl__card {
@@ -17,6 +21,13 @@
     flex-direction: column;
     align-items: end;
 
+    @media (max-width: @screen-md){
+        flex: auto;
+        align-items: center;
+        max-width: 400px;
+        width: 100%;
+    }
+
     &_content{
         h4{
             padding-top: 3.5rem;
@@ -26,6 +37,9 @@
             }
             & > p{
                 transform: rotate(-2.61deg);
+            }
+            @media (max-width: @screen-md){
+                padding-top: 5.5rem;
             }
         }
         
@@ -42,6 +56,9 @@
             transform: rotate(-3.77deg);
             white-space: nowrap;
             box-sizing: border-box;
+            @media (max-width: @screen-md) {
+                width: 400px;
+            }
         }
     }
     
@@ -107,6 +124,16 @@
     .empl__text_subtitle {
         max-width: 70%;
     }
+    @media (max-width: @screen-md){
+        &::before, &::after{
+            content: none;
+           
+        }
+        & .empl__img {
+            inset: 0;
+            padding: 0;
+        }
+    }
 }
 
 .empl__card:nth-child(2) {
@@ -114,6 +141,12 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    @media (max-width: @screen-md){
+        background-size: 101%;
+        .empl__img{
+            right: 0;
+        }
+    }
 }
 
 .empl__card:last-child {

@@ -6,6 +6,11 @@
     background-repeat: no-repeat;
     margin: 0 -60px;
     padding: 0 60px;
+    
+    @media (max-width: @screen-lg){
+        margin: 0 -30px; // 60px
+        padding: 0 30px;
+    }
 }
 
 .footer__content {
@@ -47,3 +52,24 @@
         stroke: #000;
     }
 }
+
+@media (max-width: @screen-md) {
+    .footer__bot,
+    .footer__reserve,
+    .footer__support,
+    .footer__separator {
+      display: none;
+    }
+  
+    .footer__telegram,
+    .footer__element,
+    .footer__buttonWithIcon {
+      display: inline-flex;
+    }
+  
+    .footer__buttons {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  }
+  

@@ -12,12 +12,22 @@
     align-items: center;
     flex-direction: column;
     position: relative;
+
+    @media (max-width: @screen-lg){
+      margin: 0 -30px; // 60px
+      padding: 0 30px;
+    }
   
     .intro__content {
       max-width: 58.125rem; // 930px
       margin-top: 4.75rem; // 76px
       padding-top: 8.1rem;
       position: relative;
+      @media (max-width: @screen-md){
+        h1{
+          font-size: 30px;
+        }
+      }
     }
   
     .title {
@@ -48,6 +58,11 @@
       position: absolute;
       top: 0.625rem; // 10px
       left: -0.625rem; // -10px
+      @media (max-width: @screen-md){
+        width: 120px;
+        top: 2rem; // 10px
+        left: -1rem; // -10px
+      }
     }
   
     .intro__second_image {
@@ -56,6 +71,11 @@
       bottom: -7.5rem; // -120px
       right: -0.625rem;
       will-change: transform;
+      @media (max-width: @screen-md){
+        width: 140px;
+        bottom: -6rem; // -120px
+        right: 1.25rem;
+      }
     }
   }
   

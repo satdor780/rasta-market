@@ -6,6 +6,12 @@
     margin-bottom: 6rem;
     position: relative;
 
+    @media (max-width: @screen-md){
+        flex-direction: column;
+        overflow: auto;
+        height: 100%;
+    }
+
     .image__text{
         position: absolute;
         width: 100%;
@@ -42,6 +48,9 @@
     background-repeat: no-repeat;
     border-radius: 1.25rem;
     background-color: #0E1116;
+    @media (max-width: @screen-md){
+        order: -1;
+    }
 }
 
 .about__content_info{
@@ -81,4 +90,7 @@
     object-fit: cover;
     border-radius: 1.25rem;
     overflow: hidden;
+    @media (max-width: @screen-md){
+        max-height: 294px;
+    }
 }

@@ -5,7 +5,18 @@ export const Employment = () => {
         <div className={styles.empl}>
             <div className={styles.empl__card}>
                 <div  className={styles.empl__img}>
-                    <img src='/images/advantages-1.png' />
+                    {/* <img src='/images/advantages-1.png' /> */}
+                    <picture>
+                        <source
+                            srcSet="/images/advantages-1-media.png"
+                            media="(max-width: 992px)"
+                        />
+                        <img
+                            className={styles.calc__image}
+                            src="/images/advantages-1.png"
+                            alt="Calculator"
+                        />
+                    </picture>
                 </div>
                 <div className={styles.empl__text}>
                     <p className={styles.empl__text_title}>Работай в любых местах, все в твоих руках</p>
