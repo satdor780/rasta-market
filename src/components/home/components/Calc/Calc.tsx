@@ -76,6 +76,7 @@ export const Calc = () => {
         </h2>
 
         <div className="d-flex flex-column" style={{ gap: '0.75rem' }}>
+        <div className="d-flex" style={{ gap: '0.75rem' }}>
           <Select
             placeholder="Тип работы"
             options={[
@@ -95,6 +96,7 @@ export const Calc = () => {
             value={type}
             onChange={setType}
           />
+          </div>
 
           <div className="d-flex" style={{ gap: '0.75rem' }}>
             <Select
@@ -154,11 +156,22 @@ export const Calc = () => {
           </h3>
         </div>
 
-        <img
+        {/* <img
           className={styles.calc__image}
           src="/images/calc-image.png"
           alt="Calculator"
-        />
+        /> */}
+        <picture>
+          <source
+            srcSet="/images/calc-media.png"
+            media="(max-width: 992px)"
+          />
+          <img
+            className={styles.calc__image}
+            src="/images/calc-image.png"
+            alt="Calculator"
+          />
+        </picture>
       </div>
     </div>
   )
