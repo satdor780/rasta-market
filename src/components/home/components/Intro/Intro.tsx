@@ -60,7 +60,7 @@ export const Intro = () => {
           className={styles.intro__first_image}
         />
 
-        <h1 className="font-heading fs-52 text-white font-bold text-center">
+        <h1 className="font-heading fs-52 text-white font-bold text-center text-uppercase">
           твой путь <br />
           <div className={styles.title}>
             <span>к большим деньгам</span>

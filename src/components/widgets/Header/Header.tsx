@@ -6,8 +6,10 @@ export const Header = () => {
         <div className={styles.header}>
             <nav>
                 <ul className='d-flex align-items-center gap-6' >
-                    <li>
-                        <img src="/images/logo.png" alt="logo" />
+                    <li className={styles.logo}>
+                        <a href="#">
+                            <img src="/images/logo.png" alt="logo" />
+                        </a>
                     </li>
                     <li className='px-3-5'>
                         <a href="#" className='text-white'>Вакансии</a>

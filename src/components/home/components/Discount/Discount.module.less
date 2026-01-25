@@ -4,6 +4,32 @@
     gap: 1.5625rem; // 25px
     overflow: hidden;
     margin-bottom: 6rem;
+    position: relative;
+
+    .image__text{
+        position: absolute;
+        width: 100%;
+        transform: rotate(-4.14deg);
+        overflow: hidden;
+        h4{
+            font-size: 2.1875rem;
+            text-transform: uppercase;
+        }
+        .title {
+            background-color: @primary-color;
+            color: #000;
+            height: 3.375rem;
+        
+            display: flex;
+            // align-items: center;
+            justify-content: center;
+        
+            width: 105%;
+            
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+    }
 }
 
 .about__content {
@@ -14,7 +40,6 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    // margin-right: 1.5625rem;
     border-radius: 1.25rem;
     background-color: #0E1116;
 }
@@ -26,6 +51,7 @@
 .about__heading {
     margin-bottom: 0.94rem;
     line-height: 1.2;
+    text-transform: uppercase;
 }
 
 .about__paragraph {
@@ -33,7 +59,7 @@
     color: #fff;
     margin-bottom: 8px;
     line-height: 1.1875rem;
-    
+
     &:last-of-type {
         margin-bottom: 2rem;
     }
