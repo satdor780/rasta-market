@@ -4,7 +4,8 @@ import styles from './Button.module.less';
 
 type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
   variant?: 'default' | 'outline';
-  small?: boolean
+  small?: boolean;
+  text?: string
 };
 
 export const Button = ({
@@ -14,6 +15,7 @@ export const Button = ({
   small,
   onClick,
   disabled,
+  text,
   ...buttonProps
 }: ButtonProps) => {
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -49,7 +51,11 @@ export const Button = ({
         className,
       ].filter(Boolean).join(' ')}
     >
-      {children}
+      {text ? (
+        <p>{text}</p>
+      ) : (
+        children
+      )}
     </button>
   );
 };

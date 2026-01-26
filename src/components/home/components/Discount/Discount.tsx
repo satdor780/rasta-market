@@ -21,8 +21,8 @@ export const Discount = () => {
                     <h3 className={`font-heading fs-40 text-white ${styles.about__heading}`}>Скидки своим!</h3>
                     <p className={styles.about__paragraph}>Для всех сотрудников магазина действуют персональные скидки.Пользуйтесь с удовольствием!</p>
                     <div className={`d-flex ${styles.about__buttons}`}>
-                        <Button>Устроиться в команду</Button>
-                        <Button variant="outline">Перейти в магазин</Button>
+                        <Button text='Устроиться в команду'></Button>
+                        <Button variant="outline" text='Перейти в магазин' />
                     </div>
                 </div>
             </div>

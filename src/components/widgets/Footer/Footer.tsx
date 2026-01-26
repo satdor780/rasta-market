@@ -9,19 +9,31 @@ export const Footer = () => {
                 <h3 className={`font-heading fs-40 text-white text-center ${styles.footer__heading}`}>СВЯЗАТЬСЯ</h3>
                 
                 <div className={`d-flex ${styles.footer__buttons}`}>
-                    <Button className={styles.footer__bot}>Бот</Button>
-                    <Button variant="outline" className={styles.footer__reserve}>Резерв бот</Button>
-                    <Button variant="outline" className={styles.footer__support}>Поддержка</Button>
-
-                    <Button className={styles.footer__telegram}>Telegram</Button>
-                    <Button variant="outline" className={styles.footer__element}>Element</Button>
+                    <a href="#" className={styles.footer__bot}>
+                        <Button  text='Бот' />
+                    </a>
+                    <a href="#" className={styles.footer__reserve}>
+                        <Button variant="outline"  text='Резерв бот' />
+                    </a>
+                    <a href="#" className={styles.footer__support}>
+                        <Button variant="outline"  text='Поддержка' />
+                    </a>
+                    <a href="#" className={styles.footer__telegram} >
+                        <Button text='Telegram' />
+                    </a>
+                    <a href="#" className={styles.footer__element}>
+                        <Button variant="outline"  text='Element' />
+                    </a>
                     
                     <div className={styles.footer__separator} />
-
-                    <Button className={styles.footer__buttonWithIcon}>
-                        Перейти в магазин
-                        <ArrowBase className={styles.footer__arrow} color='#000000' />
-                    </Button>
+                    <a href="#" className={styles.footer__buttonWithIcon}>
+                        <Button>
+                            <p>
+                                Перейти в магазин
+                            </p>
+                            <ArrowBase className={styles.footer__arrow} color='#000000' />
+                        </Button>
+                    </a>
                 </div>
             </div>
         </footer>

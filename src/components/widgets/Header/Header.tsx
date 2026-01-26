@@ -19,7 +19,7 @@ export const Header = () => {
                     </li>
                 </ul>
             </nav>
-            <Button small >Войти</Button>
+            <Button small text='Войти' />
         </div>
     )
 }

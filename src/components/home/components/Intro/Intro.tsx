@@ -63,7 +63,7 @@ export const Intro = () => {
         <h1 className="font-heading fs-52 text-white font-bold text-center text-uppercase">
           твой путь <br />
           <div className={styles.title}>
-            <span>к большим деньгам</span>
+            <p>к большим деньгам</p>
           </div>
           начинается <br />
           <b>здесь</b>
@@ -78,8 +78,8 @@ export const Intro = () => {
       </div>
 
       <div className={styles.intro__footer}>
-        <Button>Что за Раста такой</Button>
-        <Button variant="outline">Скидки нашим</Button>
+        <Button text='Что за Раста такой' />
+        <Button variant="outline" text='Скидки нашим' />
       </div>
     </div>
   );

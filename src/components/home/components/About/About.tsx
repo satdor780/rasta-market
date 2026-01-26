@@ -11,8 +11,8 @@ export const About = () => {
                     <p className={styles.about__paragraph}>Нам важно качество от выбора семян и сортов до реализации, поэтому мы в поисках надежного персонала с мозгами.</p>
                     <p className={styles.about__paragraph}>Мы всегда рады видеть новых сотрудников, но принимаем не всех</p>
                     <div className={`d-flex ${styles.about__buttons}`}>
-                        <Button>Устроиться в команду</Button>
-                        <Button variant="outline">Задать вопрос</Button>
+                        <Button text="Устроиться в команду" />
+                        <Button variant="outline" text='Задать вопрос' />
                     </div>
                 </div>
             </div>

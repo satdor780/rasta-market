@@ -7,11 +7,15 @@
     position: relative;
     height: 43.12rem;
     overflow: hidden;
+    margin-top: 2.56rem;
 
     @media (max-width: @screen-lg){
         display: grid;
         grid-template-rows: 59fr 41fr;
         height: auto;
+    }
+    @media (max-width: @screen-sm){
+        margin-top: 0;
     }
     .calc__content {
         width: 51.2%;

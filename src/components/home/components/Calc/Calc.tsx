@@ -137,9 +137,8 @@ export const Calc = () => {
         <Button
           style={{ width: 'fit-content' }}
           onClick={handleCalculate}
-        >
-          Рассчитать доход
-        </Button>
+          text='Рассчитать доход'
+        />
       </div>
 
       <div className={styles.calc__result}>
