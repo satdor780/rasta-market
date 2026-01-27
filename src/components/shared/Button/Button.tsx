@@ -1,16 +1,16 @@
-import React, { useRef } from 'react';
-import { gsap } from 'gsap';
-import styles from './Button.module.less';
+import React, { useRef } from "react";
+import { gsap } from "gsap";
+import styles from "./Button.module.less";
 
 type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
-  variant?: 'default' | 'outline';
+  variant?: "default" | "outline";
   small?: boolean;
-  text?: string
+  text?: string;
 };
 
 export const Button = ({
   children,
-  variant = 'default',
+  variant = "default",
   className,
   small,
   onClick,
@@ -29,10 +29,10 @@ export const Button = ({
       {
         scale: 0.95,
         duration: 0.12,
-        ease: 'power2.out',
+        ease: "power2.out",
         yoyo: true,
         repeat: 1,
-      }
+      },
     );
 
     onClick?.(e);
@@ -49,13 +49,11 @@ export const Button = ({
         styles[variant],
         small && styles.small,
         className,
-      ].filter(Boolean).join(' ')}
+      ]
+        .filter(Boolean)
+        .join(" ")}
     >
-      {text ? (
-        <p>{text}</p>
-      ) : (
-        children
-      )}
+      {text ? <p>{text}</p> : children}
     </button>
   );
 };

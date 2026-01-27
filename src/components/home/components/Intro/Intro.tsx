@@ -1,42 +1,42 @@
-import { useEffect, useRef } from 'react';
-import { gsap } from 'gsap';
+import { useEffect, useRef } from "react";
+import { gsap } from "gsap";
 
-import { Button } from '../../../shared';
-import { Header } from '../../../widgets/Header';
-import styles from './Intro.module.less';
+import { Button } from "../../../shared";
+import { Header } from "../../../widgets/Header";
+import styles from "./Intro.module.less";
 
 export const Intro = () => {
   const firstImageRef = useRef<HTMLImageElement>(null);
   const secondImageRef = useRef<HTMLImageElement>(null);
 
   useEffect(() => {
-    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
 
     tl.fromTo(
       firstImageRef.current,
       { x: -100, opacity: 0 },
-      { x: 0, opacity: 1, duration: 0.8 }
+      { x: 0, opacity: 1, duration: 0.8 },
     ).fromTo(
       secondImageRef.current,
       { x: 100, opacity: 0 },
       { x: 0, opacity: 1, duration: 0.8 },
-      '-=0.4'
+      "-=0.4",
     );
   }, []);
 
   useEffect(() => {
-    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-  
+    const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+
     tl.fromTo(
       firstImageRef.current,
       { x: -100, opacity: 0 },
-      { x: 0, opacity: 1, duration: 0.8 }
+      { x: 0, opacity: 1, duration: 0.8 },
     )
       .fromTo(
         secondImageRef.current,
         { x: 100, opacity: 0 },
         { x: 0, opacity: 1, duration: 0.8 },
-        '-=0.4'
+        "-=0.4",
       )
       // ⬇️ парение начинается ПОСЛЕ прилёта
       .to(secondImageRef.current, {
@@ -44,9 +44,9 @@ export const Intro = () => {
         duration: 2.5,
         repeat: -1,
         yoyo: true,
-        ease: 'sine.inOut',
+        ease: "sine.inOut",
       });
-  }, [])
+  }, []);
 
   return (
     <div className={styles.intro}>
@@ -78,8 +78,8 @@ export const Intro = () => {
       </div>
 
       <div className={styles.intro__footer}>
-        <Button text='Что за Раста такой' />
-        <Button variant="outline" text='Скидки нашим' />
+        <Button text="Что за Раста такой" />
+        <Button variant="outline" text="Скидки нашим" />
       </div>
     </div>
   );

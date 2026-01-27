@@ -1,1 +1,1 @@
-export * from './Calc'
+export * from "./Calc";
