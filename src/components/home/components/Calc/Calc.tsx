@@ -75,30 +75,30 @@ export const Calc = () => {
           Калькулятор твоего заработка
         </h2>
 
-        <div className="d-flex flex-column" style={{ gap: '0.75rem' }}>
-        <div className="d-flex" style={{ gap: '0.75rem' }}>
-          <Select
-            placeholder="Тип работы"
-            options={[
-              { value: 'courier', label: 'Курьер' },
-              { value: 'warehouse', label: 'Склад' }
-            ]}
-            value={profession}
-            onChange={setProfession}
-          />
+        <div className="d-flex flex-column custom-gap" style={{ gap: '0.75rem' }}>
+          <div className="d-flex flex-column flex-sm-row custom-gap" style={{ gap: '0.75rem' }}>
+            <Select
+              placeholder="Тип работы"
+              options={[
+                { value: 'courier', label: 'Курьер' },
+                { value: 'warehouse', label: 'Склад' }
+              ]}
+              value={profession}
+              onChange={setProfession}
+            />
 
-          <Select
-            placeholder="Тип товара"
-            options={[
-              { value: 'resin', label: 'Гашиш' },
-              { value: 'grass', label: 'Шишки' }
-            ]}
-            value={type}
-            onChange={setType}
-          />
+            <Select
+              placeholder="Тип товара"
+              options={[
+                { value: 'resin', label: 'Гашиш' },
+                { value: 'grass', label: 'Шишки' }
+              ]}
+              value={type}
+              onChange={setType}
+            />
           </div>
 
-          <div className="d-flex" style={{ gap: '0.75rem' }}>
+          <div className="d-flex flex-column flex-sm-row custom-gap" style={{ gap: '0.75rem' }}>
             <Select
               placeholder="Город"
               options={[
