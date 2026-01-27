@@ -14,6 +14,7 @@ export default defineConfig({
   css: {
     preprocessorOptions: {
       less: {
+        javascriptEnabled: true,
         additionalData: `
           @import "${path.resolve(__dirname, "src/styles/variables.less")}";
         `,
