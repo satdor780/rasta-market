@@ -24,18 +24,42 @@
   }
 
   .intro__content {
-    max-width: 58.125rem; // 930px
-    margin-top: 4.75rem; // 76px
+    max-width: 58.125rem;
+    margin-top: 4.75rem;
     padding-top: 8.1rem;
     position: relative;
+
+    h1 > b {
+      color: @primary-color;
+    }
+
     @media (max-width: @screen-md) {
       h1 {
         font-size: 30px;
       }
     }
-    @media (max-width: @screen-md) {
+    @media (max-width: @screen-sm) {
       h1 {
         font-size: 20px;
+      }
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      width: 11.125rem;
+      height: 3.9375rem;
+
+      background-image: url("/images/header-vector.svg");
+      background-repeat: no-repeat;
+      background-size: contain;
+
+      bottom: -4.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      @media (max-width: @screen-sm) {
+        width: 73px;
+        height: 26px;
+        bottom: -40px;
       }
     }
   }

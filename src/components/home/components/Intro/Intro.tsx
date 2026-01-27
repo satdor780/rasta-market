@@ -10,21 +10,8 @@ export const Intro = () => {
   const secondImageRef = useRef<HTMLImageElement>(null);
 
   useEffect(() => {
-    const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+    if (!firstImageRef.current || !secondImageRef.current) return;
 
-    tl.fromTo(
-      firstImageRef.current,
-      { x: -100, opacity: 0 },
-      { x: 0, opacity: 1, duration: 0.8 },
-    ).fromTo(
-      secondImageRef.current,
-      { x: 100, opacity: 0 },
-      { x: 0, opacity: 1, duration: 0.8 },
-      "-=0.4",
-    );
-  }, []);
-
-  useEffect(() => {
     const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
 
     tl.fromTo(
@@ -38,7 +25,6 @@ export const Intro = () => {
         { x: 0, opacity: 1, duration: 0.8 },
         "-=0.4",
       )
-      // ⬇️ парение начинается ПОСЛЕ прилёта
       .to(secondImageRef.current, {
         y: -12,
         duration: 2.5,
@@ -46,6 +32,10 @@ export const Intro = () => {
         yoyo: true,
         ease: "sine.inOut",
       });
+
+    return () => {
+      tl.kill();
+    };
   }, []);
 
   return (
